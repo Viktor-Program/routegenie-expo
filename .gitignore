@@ -1,0 +1,24 @@
+﻿# Node / Expo / Metro
+node_modules/
+.expo/
+.expo-shared/
+dist/
+web-build/
+.cache/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# TypeScript
+*.tsbuildinfo
+
+# macOS / Windows / Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Env & secrets (none yet, but safe)
+.env
+.env.*.local
